@@ -9,9 +9,9 @@
 
 현대오토에버 모빌리티 SW스쿨 스마트팩토리 2조 와트에버 (2026.11.11 ~ 11.24)
 
-<img src="presentation/screenshots/monitoring_peak_warning.png" width="820" alt="통합 모니터링 화면">
+<img src="presentation/screenshots/demo_peak_response.gif" width="820" alt="피크 대응 시연 화면">
 
-예상 피크가 목표(1,500 kW)를 넘자 ESS 방전 155 kW를 추천하는 통합 모니터링 화면
+예상 피크 경고 → ESS 방전 추천 적용 → 정상 복귀 → 설비 모니터링에서 원인 구역 확인 (시연 시나리오)
 
 [시연 영상](https://www.youtube.com/watch?v=UBxUccKGEMU) · [발표 자료 (PDF)](presentation/2조_SFaaS.pdf)
 
